@@ -1,4 +1,4 @@
-**Français** · [English](README.en.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
+**Français** · [English](README.en.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [Українська](README.uk.md)
 
 # AS2Tools
 
@@ -17,7 +17,7 @@ L’exécutable n’est pas signé, Windows SmartScreen peut donc afficher « Wi
 - Aperçus 2D et 3D, et export direct dans un mod (`map`, `map.net`, `map.ply`, `.materials` et minicarte).
 - Catalogues des ressources du jeu et du mod, inspecteur de fichiers et aperçu 3D des modèles.
 - Gestion des cartes et des missions du mod de travail.
-- Interface et documentation en français, anglais, allemand et russe.
+- Interface et documentation en français, anglais, allemand, russe et ukrainien.
 
 ## Prérequis
 

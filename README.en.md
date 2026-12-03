@@ -1,4 +1,4 @@
-[Français](README.md) · **English** · [Deutsch](README.de.md) · [Русский](README.ru.md)
+[Français](README.md) · **English** · [Deutsch](README.de.md) · [Русский](README.ru.md) · [Українська](README.uk.md)
 
 # AS2Tools
 
@@ -17,7 +17,7 @@ The executable is not signed, so Windows SmartScreen may show “Windows protect
 - 2D and 3D previews, with direct export to a mod (`map`, `map.net`, `map.ply`, `.materials` and minimap).
 - Game and mod asset catalogs, a file inspector and 3D model previews.
 - Map and mission management for the working mod.
-- Interface and documentation in French, English, German and Russian.
+- Interface and documentation in French, English, German, Russian and Ukrainian.
 
 ## Requirements
 

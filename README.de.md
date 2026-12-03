@@ -1,4 +1,4 @@
-[Français](README.md) · [English](README.en.md) · **Deutsch** · [Русский](README.ru.md)
+[Français](README.md) · [English](README.en.md) · **Deutsch** · [Русский](README.ru.md) · [Українська](README.uk.md)
 
 # AS2Tools
 
@@ -17,7 +17,7 @@ Die ausführbare Datei ist nicht signiert, daher kann Windows SmartScreen „Der
 - 2D- und 3D-Vorschau sowie direkter Export in einen Mod (`map`, `map.net`, `map.ply`, `.materials` und Minikarte).
 - Ressourcenkataloge für Spiel und Mod, Dateiinspektor und 3D-Vorschau der Modelle.
 - Verwaltung der Karten und Missionen des Arbeitsmods.
-- Oberfläche und Dokumentation auf Französisch, Englisch, Deutsch und Russisch.
+- Oberfläche und Dokumentation auf Französisch, Englisch, Deutsch, Russisch und Ukrainisch.
 
 ## Voraussetzungen
 
