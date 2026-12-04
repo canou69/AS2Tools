@@ -12,6 +12,8 @@ AS2Tools est un atelier Windows gratuit qui complète l’éditeur GEM. Il gén�
 
 ### [⬇ Télécharger la version de développement](../../releases/latest)
 
+### [📖 Guide illustré : réparer un mod, pas à pas](guide/fr.md)
+
 ![Fenêtre « Changer de modèle » : deux soldats allemands comparés en 3D](images/comparaison-fr.png)
 
 ## Ce que vous pouvez faire
