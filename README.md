@@ -1,37 +1,36 @@
 **Français** · [English](README.en.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [Українська](README.uk.md)
 
-# AS2Tools
+# AS2Tools · 🚧 en développement
 
-Atelier Windows pour créer des cartes et des mods de *Men of War: Assault Squad 2* avec l’éditeur GEM.
+**Créez vos champs de bataille pour *Men of War: Assault Squad 2*, et remettez en état les vieux mods.**
 
-## Télécharger
+> [!WARNING]
+> **AS2Tools est en cours de développement.** Des fonctions sont incomplètes, d’autres vont changer, et des bugs sont à prévoir.
+> **Sauvegardez votre mod avant de l’ouvrir dans AS2Tools**, puis vérifiez chaque carte et chaque mission dans GEM.
 
-Téléchargez `Installer-AS2Tools.exe` depuis la [dernière version](../../releases/latest). L’installateur contient l’application et son runtime .NET, aucun autre fichier n’est nécessaire.
+AS2Tools est un atelier Windows gratuit qui complète l’éditeur GEM. Il génère des cartes, explore les missions et aide à trouver ce qui bloque un mod.
 
-L’exécutable n’est pas signé, Windows SmartScreen peut donc afficher « Windows a protégé votre ordinateur ». Pour continuer, choisissez **Informations complémentaires**, puis **Exécuter quand même**.
+### [⬇ Télécharger la version de développement](../../releases/latest)
 
-## Fonctions
+![Fenêtre « Changer de modèle » : deux soldats allemands comparés en 3D](images/comparaison-fr.png)
 
-- Génération procédurale de cartes avec une graine reproductible. Thèmes : bocage, vallée fluviale, désert, oasis, plaine d’Europe de l’Est, île ou littoral du Pacifique, zone ferroviaire, bourg et campagne enneigée.
-- Agents de génération réglables : relief, hydrologue (rivières, gués, littoral), bâtisseur de routes, pontonnier, ingénieur ferroviaire, géomètre et forestier.
-- Aperçus 2D et 3D, et export direct dans un mod (`map`, `map.net`, `map.ply`, `.materials` et minicarte).
-- Catalogues des ressources du jeu et du mod, inspecteur de fichiers et aperçu 3D des modèles.
-- Gestion des cartes et des missions du mod de travail.
-- Interface et documentation en français, anglais, allemand, russe et ukrainien.
+## Ce que vous pouvez faire
 
-## Prérequis
+- 🗺️ **Générer une carte complète :** bocage, désert, île du Pacifique, campagne enneigée… avec relief, rivières, routes et ponts. Elle s’ouvre ensuite dans GEM.
+- 📍 **Partir d’un vrai lieu en France :** AS2Tools utilise les données de l’IGN, en privilégiant les sources proches de 1939-1945.
+- 🔧 **Réparer un ancien mod :** l’atelier repère les véhicules, soldats, textures et sons manquants, puis propose des remplaçants.
+- 🔍 **Comprendre une mission :** unités, déclencheurs et objectifs sont présentés en clair et situés sur la carte.
+- 🪖 **Changer un modèle :** comparez l’ancien et le nouveau en 3D avant de valider. Le dernier remplacement peut être annulé.
+- 🚨 **Traduire les erreurs de GEM :** l’atelier lit le journal du jeu et vous mène à l’élément à corriger.
 
-- Windows 10 ou 11, 64 bits.
-- *Men of War: Assault Squad 2* installé, avec l’éditeur GEM (`mowas_2_ed.exe`).
+## Démarrer
 
-## Premiers pas
+1. Installez AS2Tools et ouvrez-le.
+2. Choisissez ou créez un mod.
+3. Créez votre première carte, ou ouvrez une mission existante.
 
-1. Lancez l’installateur, puis ouvrez AS2Tools depuis le menu Démarrer.
-2. Dans **Installation du jeu…**, indiquez le dossier qui contient `mowas_2_ed.exe`. Dans Steam, ce dossier s’ouvre par **Propriétés → Fichiers installés → Parcourir**.
-3. Choisissez ou créez un mod de travail, puis une nouvelle carte dans **Cartes**.
+Il vous faut Windows 10 ou 11 (64 bits) et *Men of War: Assault Squad 2*. L’application et sa documentation existent en français, anglais, allemand, russe et ukrainien.
 
-La documentation complète est intégrée à l’application.
+> L’installateur n’est pas signé. Si Windows affiche un avertissement, choisissez **Informations complémentaires**, puis **Exécuter quand même**.
 
-## Licence
-
-[MIT](LICENSE).
+Licence [MIT](LICENSE) · Projet indépendant, sans lien avec les éditeurs du jeu.

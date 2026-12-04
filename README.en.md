@@ -1,37 +1,36 @@
 [Français](README.md) · **English** · [Deutsch](README.de.md) · [Русский](README.ru.md) · [Українська](README.uk.md)
 
-# AS2Tools
+# AS2Tools · 🚧 in development
 
-A Windows workshop for building *Men of War: Assault Squad 2* maps and mods with the GEM editor.
+**Build your own battlefields for *Men of War: Assault Squad 2*, and get old mods working again.**
 
-## Download
+> [!WARNING]
+> **AS2Tools is still in development.** Some features are incomplete, others will change, and you should expect bugs.
+> **Back up your mod before opening it in AS2Tools**, then check every map and mission in GEM.
 
-Get `Installer-AS2Tools.exe` from the [latest release](../../releases/latest). The installer includes the application and its .NET runtime, so you do not need any other file.
+AS2Tools is a free Windows workshop that complements the GEM editor. It generates maps, explores missions and helps you find what is breaking a mod.
 
-The executable is not signed, so Windows SmartScreen may show “Windows protected your PC”. To continue, select **More info**, then **Run anyway**.
+### [⬇ Download the development version](../../releases/latest)
 
-## Features
+![“Change model” window: two German soldiers compared in 3D](images/comparaison-en.png)
 
-- Procedural map generation from a reproducible seed. Themes: bocage, river valley, desert, oasis, Eastern European plains, Pacific island or coast, railway district, market town and snowy countryside.
-- Adjustable generation agents: terrain, hydrologist (rivers, fords, coastline), road builder, bridge builder, railway engineer, surveyor and forester.
-- 2D and 3D previews, with direct export to a mod (`map`, `map.net`, `map.ply`, `.materials` and minimap).
-- Game and mod asset catalogs, a file inspector and 3D model previews.
-- Map and mission management for the working mod.
-- Interface and documentation in French, English, German, Russian and Ukrainian.
+## What you can do
 
-## Requirements
-
-- Windows 10 or 11, 64-bit.
-- *Men of War: Assault Squad 2* with the GEM editor (`mowas_2_ed.exe`).
+- 🗺️ **Generate a complete map:** bocage, desert, Pacific island, snowy countryside… with terrain, rivers, roads and bridges. Then open it in GEM.
+- 📍 **Start from a real place in France:** AS2Tools uses data from IGN, the French mapping agency, and favors sources close to 1939–1945.
+- 🔧 **Repair an old mod:** the workshop finds missing vehicles, soldiers, textures and sounds, then suggests replacements.
+- 🔍 **Understand a mission:** units, triggers and objectives are explained in plain words and located on the map.
+- 🪖 **Change a model:** compare the old and new ones in 3D before you confirm. The last replacement can be undone.
+- 🚨 **Make sense of GEM errors:** the workshop reads the game log and takes you to the element that needs fixing.
 
 ## Getting started
 
-1. Run the installer, then open AS2Tools from the Start menu.
-2. In **Game installation…**, select the folder that contains `mowas_2_ed.exe`. In Steam, you can open this folder from **Properties → Installed Files → Browse**.
-3. Select or create a working mod, then create a new map in **Maps**.
+1. Install AS2Tools and open it.
+2. Choose or create a mod.
+3. Create your first map, or open an existing mission.
 
-The full documentation is built into the application.
+You need Windows 10 or 11 (64-bit) and *Men of War: Assault Squad 2*. The application and its documentation are available in French, English, German, Russian and Ukrainian.
 
-## License
+> The installer is not signed. If Windows shows a warning, choose **More info**, then **Run anyway**.
 
-[MIT](LICENSE).
+[MIT](LICENSE) license · Independent project, not affiliated with the game’s publishers.

@@ -1,37 +1,36 @@
 [Français](README.md) · [English](README.en.md) · **Deutsch** · [Русский](README.ru.md) · [Українська](README.uk.md)
 
-# AS2Tools
+# AS2Tools · 🚧 in Entwicklung
 
-Eine Windows-Werkstatt, um Karten und Mods für *Men of War: Assault Squad 2* mit dem GEM-Editor zu erstellen.
+**Erstelle eigene Schlachtfelder für *Men of War: Assault Squad 2* und bringe alte Mods wieder zum Laufen.**
 
-## Download
+> [!WARNING]
+> **AS2Tools befindet sich noch in Entwicklung.** Manche Funktionen sind unvollständig, andere werden sich ändern, und mit Fehlern ist zu rechnen.
+> **Sichere deinen Mod, bevor du ihn in AS2Tools öffnest**, und prüfe danach jede Karte und jede Mission in GEM.
 
-Lade `Installer-AS2Tools.exe` aus der [neuesten Version](../../releases/latest) herunter. Das Installationsprogramm enthält die Anwendung und ihre .NET-Laufzeitumgebung, weitere Dateien sind nicht nötig.
+AS2Tools ist eine kostenlose Windows-Werkstatt, die den GEM-Editor ergänzt. Sie erzeugt Karten, erschließt Missionen und hilft herauszufinden, woran ein Mod scheitert.
 
-Die ausführbare Datei ist nicht signiert, daher kann Windows SmartScreen „Der Computer wurde durch Windows geschützt“ anzeigen. Wähle zum Fortfahren **Weitere Informationen** und dann **Trotzdem ausführen**.
+### [⬇ Entwicklungsversion herunterladen](../../releases/latest)
 
-## Funktionen
+![Fenster „Modell ändern“: zwei deutsche Soldaten im 3D-Vergleich](images/comparaison-de.png)
 
-- Prozedurale Kartengenerierung mit reproduzierbarem Seed. Themen: Bocage, Flusstal, Wüste, Oase, osteuropäische Ebene, Pazifikinsel oder -küste, Bahnviertel, Marktflecken und verschneite Landschaft.
-- Einstellbare Generierungsagenten: Relief, Hydrologe (Flüsse, Furten, Küste), Straßenbauer, Brückenbauer, Eisenbahningenieur, Geometer und Förster.
-- 2D- und 3D-Vorschau sowie direkter Export in einen Mod (`map`, `map.net`, `map.ply`, `.materials` und Minikarte).
-- Ressourcenkataloge für Spiel und Mod, Dateiinspektor und 3D-Vorschau der Modelle.
-- Verwaltung der Karten und Missionen des Arbeitsmods.
-- Oberfläche und Dokumentation auf Französisch, Englisch, Deutsch, Russisch und Ukrainisch.
+## Was du damit machen kannst
 
-## Voraussetzungen
-
-- Windows 10 oder 11, 64 Bit.
-- *Men of War: Assault Squad 2* mit dem GEM-Editor (`mowas_2_ed.exe`).
+- 🗺️ **Eine vollständige Karte erzeugen:** Bocage, Wüste, Pazifikinsel, verschneite Landschaft … mit Gelände, Flüssen, Straßen und Brücken. Danach lässt sie sich in GEM öffnen.
+- 📍 **Von einem echten Ort in Frankreich ausgehen:** AS2Tools nutzt Daten des französischen Geografieinstituts IGN und bevorzugt Quellen aus der Zeit um 1939–1945.
+- 🔧 **Einen alten Mod reparieren:** Die Werkstatt findet fehlende Fahrzeuge, Soldaten, Texturen und Klänge und schlägt Ersatz vor.
+- 🔍 **Eine Mission verstehen:** Einheiten, Auslöser und Ziele werden verständlich dargestellt und auf der Karte gezeigt.
+- 🪖 **Ein Modell ändern:** Vergleiche das alte und das neue in 3D, bevor du bestätigst. Die letzte Ersetzung lässt sich rückgängig machen.
+- 🚨 **GEM-Fehler verstehen:** Die Werkstatt liest das Protokoll des Spiels und führt dich zu dem Element, das korrigiert werden muss.
 
 ## Erste Schritte
 
-1. Starte das Installationsprogramm und öffne AS2Tools danach über das Startmenü.
-2. Wähle unter **Spielinstallation…** den Ordner mit `mowas_2_ed.exe`. In Steam öffnest du ihn über **Eigenschaften → Installierte Dateien → Durchsuchen**.
-3. Wähle einen Arbeitsmod oder lege einen neuen an. Erstelle dann unter **Karten** eine neue Karte.
+1. Installiere und öffne AS2Tools.
+2. Wähle oder erstelle einen Mod.
+3. Erstelle deine erste Karte oder öffne eine vorhandene Mission.
 
-Die vollständige Dokumentation ist in die Anwendung integriert.
+Du brauchst Windows 10 oder 11 (64 Bit) und *Men of War: Assault Squad 2*. Anwendung und Dokumentation gibt es auf Französisch, Englisch, Deutsch, Russisch und Ukrainisch.
 
-## Lizenz
+> Das Installationsprogramm ist nicht signiert. Wenn Windows eine Warnung anzeigt, wähle **Weitere Informationen** und dann **Trotzdem ausführen**.
 
-[MIT](LICENSE).
+[MIT](LICENSE)-Lizenz · Unabhängiges Projekt ohne Verbindung zu den Herausgebern des Spiels.
