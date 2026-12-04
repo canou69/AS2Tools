@@ -19,6 +19,7 @@ AS2Tools ist eine kostenlose Windows-Werkstatt, die den GEM-Editor ergänzt. Sie
 - 🗺️ **Eine vollständige Karte erzeugen:** Bocage, Wüste, Pazifikinsel, verschneite Landschaft … mit Gelände, Flüssen, Straßen und Brücken. Danach lässt sie sich in GEM öffnen.
 - 📍 **Von einem echten Ort in Frankreich ausgehen:** AS2Tools nutzt Daten des französischen Geografieinstituts IGN und bevorzugt Quellen aus der Zeit um 1939–1945.
 - 🔧 **Einen alten Mod reparieren:** Die Werkstatt findet fehlende Fahrzeuge, Soldaten, Texturen und Klänge und schlägt Ersatz vor.
+- 🧩 **Andere Men-of-War-Spiele nutzen (experimentell):** Finde das Original eines fehlenden Modells in den Spielen der Reihe, die du besitzt.
 - 🔍 **Eine Mission verstehen:** Einheiten, Auslöser und Ziele werden verständlich dargestellt und auf der Karte gezeigt.
 - 🪖 **Ein Modell ändern:** Vergleiche das alte und das neue in 3D, bevor du bestätigst. Die letzte Ersetzung lässt sich rückgängig machen.
 - 🚨 **GEM-Fehler verstehen:** Die Werkstatt liest das Protokoll des Spiels und führt dich zu dem Element, das korrigiert werden muss.

@@ -19,6 +19,7 @@ AS2Tools is a free Windows workshop that complements the GEM editor. It generate
 - 🗺️ **Generate a complete map:** bocage, desert, Pacific island, snowy countryside… with terrain, rivers, roads and bridges. Then open it in GEM.
 - 📍 **Start from a real place in France:** AS2Tools uses data from IGN, the French mapping agency, and favors sources close to 1939–1945.
 - 🔧 **Repair an old mod:** the workshop finds missing vehicles, soldiers, textures and sounds, then suggests replacements.
+- 🧩 **Draw on the other Men of War games (experimental):** find the original of a missing model in the games of the series you own.
 - 🔍 **Understand a mission:** units, triggers and objectives are explained in plain words and located on the map.
 - 🪖 **Change a model:** compare the old and new ones in 3D before you confirm. The last replacement can be undone.
 - 🚨 **Make sense of GEM errors:** the workshop reads the game log and takes you to the element that needs fixing.
